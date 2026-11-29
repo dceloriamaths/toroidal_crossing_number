@@ -1,0 +1,36 @@
+knot,lower_plus,lower_minus,category,source_label,explanation
+3_1,0,0,torus,prop:basic,Both values zero for a knot lying on the standard Heegaard torus.
+4_1,2,2,figure_eight,ex:figure-eight; cor:hyperbolic,Hyperbolic lower bound two and explicit two-crossing certificates for both signs.
+5_1,0,0,torus,prop:basic,Both values zero for a knot lying on the standard Heegaard torus.
+5_2,2,3,twist_signed,thm:poly-census; app:computations,Exactly one sign has value two. The stored grid certificate fixes that sign; the opposite sign has lower bound three.
+6_1,3,2,twist_signed,thm:poly-census; app:computations,Exactly one sign has value two. The stored grid certificate fixes that sign; the opposite sign has lower bound three.
+6_2,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+6_3,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+7_1,0,0,torus,prop:basic,Both values zero for a knot lying on the standard Heegaard torus.
+7_2,2,3,twist_signed,thm:poly-census; app:computations,Exactly one sign has value two. The stored grid certificate fixes that sign; the opposite sign has lower bound three.
+7_3,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+7_4,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+7_5,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+7_6,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+7_7,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_1,3,2,twist_signed,thm:poly-census; app:computations,Exactly one sign has value two. The stored grid certificate fixes that sign; the opposite sign has lower bound three.
+8_2,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_3,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_4,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_5,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_6,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_7,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_8,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_9,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_10,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_11,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_12,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_13,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_14,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_15,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_16,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_17,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_18,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_19,0,0,torus,prop:basic,Both values zero for a knot lying on the standard Heegaard torus.
+8_20,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.
+8_21,3,3,polynomial_census,thm:poly-census; app:computations,Both signs excluded at two crossings by the census theorem; use the recorded annular and cellular checks.

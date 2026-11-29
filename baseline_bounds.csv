@@ -1,0 +1,64 @@
+knot,base_knot,hand,crossing_number,grid_size,tunnel_number,lower_plus,upper_plus,best_plus_method,lower_minus,upper_minus,best_minus_method,exact_pair
+3_1,3_1,listed hand,3,5,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+m(3_1),3_1,mirror,3,5,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+4_1,4_1,listed hand,4,6,1,2,2,fixed-grid routing,2,2,fixed-grid routing,True
+5_1,5_1,listed hand,5,7,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+m(5_1),5_1,mirror,5,7,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+5_2,5_2,listed hand,5,7,1,2,2,fixed-grid routing,2,4,fixed-grid routing,False
+m(5_2),5_2,mirror,5,7,1,2,4,fixed-grid routing,2,2,fixed-grid routing,False
+6_1,6_1,listed hand,6,8,1,2,4,fixed-grid routing,2,2,fixed-grid routing,False
+m(6_1),6_1,mirror,6,8,1,2,2,fixed-grid routing,2,4,fixed-grid routing,False
+6_2,6_2,listed hand,6,8,1,2,4,fixed-grid routing,2,3,fixed-grid routing,False
+m(6_2),6_2,mirror,6,8,1,2,3,fixed-grid routing,2,4,fixed-grid routing,False
+6_3,6_3,listed hand,6,8,1,2,4,amphichiral transfer,2,4,fixed-grid routing,False
+7_1,7_1,listed hand,7,9,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+m(7_1),7_1,mirror,7,9,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+7_2,7_2,listed hand,7,9,1,2,2,fixed-grid routing,2,10,fixed-grid routing,False
+m(7_2),7_2,mirror,7,9,1,2,10,fixed-grid routing,2,2,fixed-grid routing,False
+7_3,7_3,listed hand,7,9,1,2,3,fixed-grid routing,2,6,fixed-grid routing,False
+m(7_3),7_3,mirror,7,9,1,2,6,fixed-grid routing,2,3,fixed-grid routing,False
+7_4,7_4,listed hand,7,9,1,2,4,fixed-grid routing,2,10,fixed-grid routing,False
+m(7_4),7_4,mirror,7,9,1,2,10,fixed-grid routing,2,4,fixed-grid routing,False
+7_5,7_5,listed hand,7,9,1,2,4,fixed-grid routing,2,6,fixed-grid routing,False
+m(7_5),7_5,mirror,7,9,1,2,6,fixed-grid routing,2,4,fixed-grid routing,False
+7_6,7_6,listed hand,7,9,1,2,5,fixed-grid routing,2,9,grid beam search,False
+m(7_6),7_6,mirror,7,9,1,2,9,grid beam search,2,5,fixed-grid routing,False
+7_7,7_7,listed hand,7,9,1,2,8,fixed-grid routing,2,6,fixed-grid routing,False
+m(7_7),7_7,mirror,7,9,1,2,6,fixed-grid routing,2,8,fixed-grid routing,False
+8_1,8_1,listed hand,8,10,1,2,6,fixed-grid routing,2,2,fixed-grid routing,False
+m(8_1),8_1,mirror,8,10,1,2,2,fixed-grid routing,2,6,fixed-grid routing,False
+8_2,8_2,listed hand,8,10,1,2,6,fixed-grid routing,2,3,fixed-grid routing,False
+m(8_2),8_2,mirror,8,10,1,2,3,fixed-grid routing,2,6,fixed-grid routing,False
+8_3,8_3,listed hand,8,10,1,2,4,fixed-grid routing,2,4,fixed-grid routing,False
+8_4,8_4,listed hand,8,10,1,2,5,fixed-grid routing,2,4,fixed-grid routing,False
+m(8_4),8_4,mirror,8,10,1,2,4,fixed-grid routing,2,5,fixed-grid routing,False
+8_5,8_5,listed hand,8,10,1,2,6,fixed-grid routing,2,8,fixed-grid routing,False
+m(8_5),8_5,mirror,8,10,1,2,8,fixed-grid routing,2,6,fixed-grid routing,False
+8_6,8_6,listed hand,8,10,1,2,6,fixed-grid routing,2,8,fixed-grid routing,False
+m(8_6),8_6,mirror,8,10,1,2,8,fixed-grid routing,2,6,fixed-grid routing,False
+8_7,8_7,listed hand,8,10,1,2,4,fixed-grid routing,2,8,fixed-grid routing,False
+m(8_7),8_7,mirror,8,10,1,2,8,fixed-grid routing,2,4,fixed-grid routing,False
+8_8,8_8,listed hand,8,10,1,2,11,fixed-grid routing,2,6,fixed-grid routing,False
+m(8_8),8_8,mirror,8,10,1,2,6,fixed-grid routing,2,11,fixed-grid routing,False
+8_9,8_9,listed hand,8,10,1,2,6,fixed-grid routing,2,6,fixed-grid routing,False
+8_10,8_10,listed hand,8,10,1,2,8,fixed-grid routing,2,8,fixed-grid routing,False
+m(8_10),8_10,mirror,8,10,1,2,8,fixed-grid routing,2,8,fixed-grid routing,False
+8_11,8_11,listed hand,8,10,1,2,6,fixed-grid routing,2,9,fixed-grid routing,False
+m(8_11),8_11,mirror,8,10,1,2,9,fixed-grid routing,2,6,fixed-grid routing,False
+8_12,8_12,listed hand,8,10,1,2,10,amphichiral transfer,2,10,fixed-grid routing,False
+8_13,8_13,listed hand,8,10,1,2,11,fixed-grid routing,2,6,fixed-grid routing,False
+m(8_13),8_13,mirror,8,10,1,2,6,fixed-grid routing,2,11,fixed-grid routing,False
+8_14,8_14,listed hand,8,10,1,2,6,fixed-grid routing,2,8,fixed-grid routing,False
+m(8_14),8_14,mirror,8,10,1,2,8,fixed-grid routing,2,6,fixed-grid routing,False
+8_15,8_15,listed hand,8,10,1,2,6,fixed-grid routing,2,11,fixed-grid routing,False
+m(8_15),8_15,mirror,8,10,1,2,11,fixed-grid routing,2,6,fixed-grid routing,False
+8_16,8_16,listed hand,8,10,2,3,8,fixed-grid routing,3,8,fixed-grid routing,False
+m(8_16),8_16,mirror,8,10,2,3,8,fixed-grid routing,3,8,fixed-grid routing,False
+8_17,8_17,listed hand,8,10,2,3,7,fixed-grid routing,3,7,amphichiral transfer,False
+8_18,8_18,listed hand,8,10,2,3,9,amphichiral transfer,3,9,fixed-grid routing,False
+8_19,8_19,listed hand,8,7,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+m(8_19),8_19,mirror,8,7,1,0,0,fixed-grid routing,0,0,fixed-grid routing,True
+8_20,8_20,listed hand,8,8,1,2,6,fixed-grid routing,2,3,fixed-grid routing,False
+m(8_20),8_20,mirror,8,8,1,2,3,fixed-grid routing,2,6,fixed-grid routing,False
+8_21,8_21,listed hand,8,8,1,2,4,fixed-grid routing,2,6,fixed-grid routing,False
+m(8_21),8_21,mirror,8,8,1,2,6,fixed-grid routing,2,4,fixed-grid routing,False

@@ -1,0 +1,36 @@
+knot,crossing_number,grid_size,tunnel_number,amphichiral,torus_type,screen_group,eta_nonnegative,a2,seifert_genus,jones_span,jones_degree_pairs_up_to_mirror,unknotting_lower_legacy,annular_method,eta_hand_convention,invariant_source,source_url
+3_1,3,5,1,False,"T(2,3)",torus,,,,,,,,,build_tcn_bounds.py:TORUS_KNOTS; manuscript prop:basic,
+4_1,4,6,1,True,,figure_eight,,,,,,,,,manuscript ex:figure-eight; stored two-crossing grid certificates,
+5_1,5,7,1,False,"T(2,5)",torus,,,,,,,,,build_tcn_bounds.py:TORUS_KNOTS; manuscript prop:basic,
+5_2,5,7,1,False,,twist,1,2,,,[],,signed_eta,"eta >= 0; degrees listed up to mirror, not matched to grid",manuscript thm:poly-census and app:computations,https://katlas.org/wiki/5_2 ; https://knotinfo.org/
+6_1,6,8,1,False,,twist,0,-2,,,"[[-4,2],[-2,4]]",,jones_extremal_degrees,"eta >= 0; degrees listed up to mirror, not matched to grid",manuscript thm:poly-census and app:computations,https://katlas.org/wiki/6_1 ; https://knotinfo.org/
+6_2,6,8,1,False,,census26,1,-1,2,6,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/6_2 ; https://knotinfo.org/
+6_3,6,8,1,True,,census26,0,1,2,6,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/6_3 ; https://knotinfo.org/
+7_1,7,9,1,False,"T(2,7)",torus,,,,,,,,,build_tcn_bounds.py:TORUS_KNOTS; manuscript prop:basic,
+7_2,7,9,1,False,,twist,1,3,,,[],,signed_eta,"eta >= 0; degrees listed up to mirror, not matched to grid",manuscript thm:poly-census and app:computations,https://katlas.org/wiki/7_2 ; https://knotinfo.org/
+7_3,7,9,1,False,,census26,2,5,2,7,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/7_3 ; https://knotinfo.org/
+7_4,7,9,1,False,,census26,1,4,1,7,[],2,annular_clasp_jones,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/7_4 ; https://knotinfo.org/
+7_5,7,9,1,False,,census26,2,4,2,7,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/7_5 ; https://knotinfo.org/
+7_6,7,9,1,False,,census26,1,1,2,7,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/7_6 ; https://knotinfo.org/
+7_7,7,9,1,False,,census26,0,-1,2,7,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/7_7 ; https://knotinfo.org/
+8_1,8,10,1,False,,twist,0,-3,,,"[[-6,2],[-2,6]]",,jones_extremal_degrees,"eta >= 0; degrees listed up to mirror, not matched to grid",manuscript thm:poly-census and app:computations,https://katlas.org/wiki/8_1 ; https://knotinfo.org/
+8_2,8,10,1,False,,census26,2,0,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_2 ; https://knotinfo.org/
+8_3,8,10,1,True,,census26,0,-4,1,8,[],2,annular_clasp_jones,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_3 ; https://knotinfo.org/
+8_4,8,10,1,False,,census26,1,-3,2,8,"[[-5,3],[-3,5]]",0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_4 ; https://knotinfo.org/
+8_5,8,10,1,False,,census26,2,-1,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_5 ; https://knotinfo.org/
+8_6,8,10,1,False,,census26,1,-2,2,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_6 ; https://knotinfo.org/
+8_7,8,10,1,False,,census26,1,2,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_7 ; https://knotinfo.org/
+8_8,8,10,1,False,,census26,0,2,2,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_8 ; https://knotinfo.org/
+8_9,8,10,1,True,,census26,0,-2,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_9 ; https://knotinfo.org/
+8_10,8,10,1,False,,census26,1,3,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_10 ; https://knotinfo.org/
+8_11,8,10,1,False,,census26,1,-1,2,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_11 ; https://knotinfo.org/
+8_12,8,10,1,True,,census26,0,-3,2,8,"[[-4,4]]",0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_12 ; https://knotinfo.org/
+8_13,8,10,1,False,,census26,0,1,2,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_13 ; https://knotinfo.org/
+8_14,8,10,1,False,,census26,1,0,2,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_14 ; https://knotinfo.org/
+8_15,8,10,1,False,,census26,2,4,2,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_15 ; https://knotinfo.org/
+8_16,8,10,2,False,,census26,1,1,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_16 ; https://knotinfo.org/
+8_17,8,10,2,True,,census26,0,-1,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_17 ; https://knotinfo.org/
+8_18,8,10,2,True,,census26,0,1,3,8,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_18 ; https://knotinfo.org/
+8_19,8,7,1,False,"T(3,4)",torus,,,,,,,,,build_tcn_bounds.py:TORUS_KNOTS; manuscript prop:basic,
+8_20,8,8,1,False,,census26,0,2,2,6,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_20 ; https://knotinfo.org/
+8_21,8,8,1,False,,census26,1,0,2,6,[],0,genus_gt_1,eta >= 0; not signed tau of the stored grid,tcn_jones_obstruction.py:CENSUS; manuscript tab:poly-screen,https://katlas.org/wiki/8_21 ; https://knotinfo.org/

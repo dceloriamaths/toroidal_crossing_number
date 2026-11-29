@@ -1,0 +1,27 @@
+knot,eta,a2,seifert_genus,jones_span,candidate_spans_plus,candidate_spans_minus,annular_clasp_check,extremal_degree_check,hand_convention
+6_2,1,-1,2,6,[4],[],False,False,eta_nonnegative
+6_3,0,1,2,6,[3],[3],False,False,eta_nonnegative
+7_3,2,5,2,7,[],[],False,False,eta_nonnegative
+7_4,1,4,1,7,"[8, 9]",[],True,False,eta_nonnegative
+7_5,2,4,2,7,[],[],False,False,eta_nonnegative
+7_6,1,1,2,7,[3],[3],False,False,eta_nonnegative
+7_7,0,-1,2,7,[4],[4],False,False,eta_nonnegative
+8_2,2,0,3,8,[],[],False,False,eta_nonnegative
+8_3,0,-4,1,8,"[9, 10]","[9, 10]",True,False,eta_nonnegative
+8_4,1,-3,2,8,"[7, 8]",[],False,True,eta_nonnegative
+8_5,2,-1,3,8,[],[],False,False,eta_nonnegative
+8_6,1,-2,2,8,[6],[],False,False,eta_nonnegative
+8_7,1,2,3,8,[5],[],False,False,eta_nonnegative
+8_8,0,2,2,8,[5],[5],False,False,eta_nonnegative
+8_9,0,-2,3,8,[6],[6],False,False,eta_nonnegative
+8_10,1,3,3,8,"[5, 7]",[],False,False,eta_nonnegative
+8_11,1,-1,2,8,[4],[],False,False,eta_nonnegative
+8_12,0,-3,2,8,"[7, 8]","[7, 8]",False,True,eta_nonnegative
+8_13,0,1,2,8,[3],[3],False,False,eta_nonnegative
+8_14,1,0,2,8,[0],[0],False,False,eta_nonnegative
+8_15,2,4,2,8,[],[],False,False,eta_nonnegative
+8_16,1,1,3,8,[3],[3],False,False,eta_nonnegative
+8_17,0,-1,3,8,[4],[4],False,False,eta_nonnegative
+8_18,0,1,3,8,[3],[3],False,False,eta_nonnegative
+8_20,0,2,2,6,[5],[5],False,False,eta_nonnegative
+8_21,1,0,2,6,[0],[0],False,False,eta_nonnegative
